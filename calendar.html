@@ -20,8 +20,8 @@
 .links .about-dropdown .dropdown-menu a:hover{background:#1b3042;color:var(--gold)}
 @media(max-width:760px){.links .about-dropdown{display:block}.links .about-dropdown .dropdown-menu{position:static;box-shadow:none;border-top:1px solid #c6a66b;margin:6px 0 2px 10px;min-width:0}.links .about-dropdown .dropdown-menu a{padding:8px 12px}.links .about-dropdown summary{display:inline-block}}
 </style><meta name="theme-color" content="#101d2b">
-<link rel="manifest" href="/manifest.webmanifest">
-<link rel="apple-touch-icon" href="/assets/app-icon-192.png">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./assets/app-icon-192.png">
 </head><body><div class="top">1296 HWY 46 NORTH · SHERIDAN, ARKANSAS 72150</div><nav class="nav"><a class="brand" href="index.html"><img src="assets/little-creek-logo.png" alt="Little Creek MBC logo"><span>LITTLE CREEK<br>MISSIONARY BAPTIST CHURCH</span></a><div class="links"><a href="index.html">Home</a>
 <details class="about-dropdown"><summary>About Us</summary><div class="dropdown-menu"><a href="about.html">About Little Creek</a><a href="staff.html">Meet Our Staff</a><a href="vision.html">Our Vision</a><a href="what-we-believe.html">What We Believe</a></div></details>
 <a href="focus-students.html">Focus Students</a>
@@ -30,7 +30,7 @@
 <a href="sermons.html">Sermons</a>
 <a href="index.html#services">Service Times</a></div></nav><header class="hero"><div class="eyebrow">Stay connected</div><h1>Church Calendar</h1><p>See what's happening at Little Creek MBC. Our public calendar is dedicated to church events and activities.</p></header><section class="section light"><div class="narrow center"><h2>Upcoming Events</h2><p class="lead">Check back for additions and updates.</p><div class="calendarbox"><iframe class="calendar" title="Little Creek MBC Church Events Calendar" src="https://calendar.google.com/calendar/embed?src=8b5db6b5bb5f3ff8996541f9072b0dc70f62e8f7b70417a98344c91c596a2a0b%40group.calendar.google.com&amp;ctz=America%2FChicago" frameborder="0" scrolling="no" loading="lazy"></iframe></div><p class="muted">Only events added to the public Little Creek MBC — Church Events calendar should appear here. Calendar display and refresh timing are controlled by Google.</p></div></section><footer class="footer"><div><strong>LITTLE CREEK MISSIONARY BAPTIST CHURCH</strong><br><span style="color:var(--gold);font-style:italic">One Church. One Mission. Every Generation.</span></div><div><small>1296 Hwy 46 North · P.O. Box 389<br>Sheridan, AR 72150<br>© <span id="year"></span> Little Creek MBC</small></div></footer><script>document.getElementById('year').textContent=new Date().getFullYear();</script><script>
 if ('serviceWorker' in navigator) {
-  window.addEventListener('load', () => navigator.serviceWorker.register('/service-worker.js').catch(() => {}));
+  window.addEventListener('load', () => navigator.serviceWorker.register('./service-worker.js', {scope: './'}).catch(() => {}));
 }
 </script>
 </body></html>

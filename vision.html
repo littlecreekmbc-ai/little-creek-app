@@ -30,8 +30,8 @@
 .links .about-dropdown .dropdown-menu a:hover{background:#1b3042;color:var(--gold)}
 @media(max-width:760px){.links .about-dropdown{display:block}.links .about-dropdown .dropdown-menu{position:static;box-shadow:none;border-top:1px solid #c6a66b;margin:6px 0 2px 10px;min-width:0}.links .about-dropdown .dropdown-menu a{padding:8px 12px}.links .about-dropdown summary{display:inline-block}}
 </style><meta name="theme-color" content="#101d2b">
-<link rel="manifest" href="/manifest.webmanifest">
-<link rel="apple-touch-icon" href="/assets/app-icon-192.png">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./assets/app-icon-192.png">
 </head><body><div class="top">1296 HWY 46 NORTH · SHERIDAN, ARKANSAS 72150</div><nav class="nav"><a class="brand" href="index.html"><img src="assets/little-creek-logo.png" alt="Little Creek MBC logo"><span>LITTLE CREEK<br>MISSIONARY BAPTIST CHURCH</span></a><div class="links"><a href="index.html">Home</a>
 <details class="about-dropdown"><summary>About Us</summary><div class="dropdown-menu"><a href="about.html">About Little Creek</a><a href="staff.html">Meet Our Staff</a><a href="vision.html">Our Vision</a><a href="what-we-believe.html">What We Believe</a></div></details>
 <a href="focus-students.html">Focus Students</a>
@@ -45,7 +45,7 @@
 <section class="vision-feature"><div class="feature-inner"><img class="feature-image" src="assets/vision-go.jpg" alt="GO — Go for Jesus. Matthew 28:19–20 and Romans 1:16"><div class="feature-copy"><div class="eyebrow">03 · Mission</div><h2>GO for Jesus</h2><p>What God does in us should flow through us. The Gospel was never meant to stop at the church doors. We are called to take the message of Jesus beyond the walls of the church, reach our community, serve others, make disciples, and share the hope found in Christ.</p><p>We want to equip and encourage our church family to live out their faith wherever God has placed them—at home, at work, at school, and throughout our community. Our goal is to be intentional about sharing the love and truth of Jesus with others.</p><p><strong>Scripture:</strong> Matthew 28:19–20; Romans 1:16</p></div></div></section>
 <section class="section dark center"><div class="narrow"><h2>KNOW Him. GROW in Him. GO for Him.</h2><p class="lead">That's our vision. That's our purpose. That's our mission.</p><a class="btn" href="index.html#services">Worship With Us</a></div></section><footer class="footer"><div><strong>LITTLE CREEK MISSIONARY BAPTIST CHURCH</strong><br><span style="color:var(--gold);font-style:italic">One Church. One Mission. Every Generation.</span></div><div><small>1296 Hwy 46 North · P.O. Box 389<br>Sheridan, AR 72150<br>© <span id="year"></span> Little Creek MBC</small></div></footer><script>document.getElementById('year').textContent=new Date().getFullYear();</script><script>
 if ('serviceWorker' in navigator) {
-  window.addEventListener('load', () => navigator.serviceWorker.register('/service-worker.js').catch(() => {}));
+  window.addEventListener('load', () => navigator.serviceWorker.register('./service-worker.js', {scope: './'}).catch(() => {}));
 }
 </script>
 </body></html>

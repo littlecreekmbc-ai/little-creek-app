@@ -20,8 +20,8 @@
 .links .about-dropdown .dropdown-menu a:hover{background:#1b3042;color:var(--gold)}
 @media(max-width:760px){.links .about-dropdown{display:block}.links .about-dropdown .dropdown-menu{position:static;box-shadow:none;border-top:1px solid #c6a66b;margin:6px 0 2px 10px;min-width:0}.links .about-dropdown .dropdown-menu a{padding:8px 12px}.links .about-dropdown summary{display:inline-block}}
 </style><meta name="theme-color" content="#101d2b">
-<link rel="manifest" href="/manifest.webmanifest">
-<link rel="apple-touch-icon" href="/assets/app-icon-192.png">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./assets/app-icon-192.png">
 </head><body><div class="top">1296 HWY 46 NORTH · SHERIDAN, ARKANSAS 72150</div><nav class="nav"><a class="brand" href="index.html"><img src="assets/little-creek-logo.png" alt="Little Creek MBC logo"><span>LITTLE CREEK<br>MISSIONARY BAPTIST CHURCH</span></a><div class="links"><a href="index.html">Home</a>
 <details class="about-dropdown"><summary>About Us</summary><div class="dropdown-menu"><a href="about.html">About Little Creek</a><a href="staff.html">Meet Our Staff</a><a href="vision.html">Our Vision</a><a href="what-we-believe.html">What We Believe</a></div></details>
 <a href="focus-students.html">Focus Students</a>
@@ -30,7 +30,7 @@
 <a href="sermons.html">Sermons</a>
 <a href="index.html#services">Service Times</a></div></nav><header class="hero"><div class="eyebrow">Little Creek MBC · Student Ministry</div><h1>FOCUS<br>STUDENT MINISTRIES</h1><p>Focused on Christ. Grounded in Truth.</p><div class="grade-range">For students in 6th–12th grade</div><div class="key-verse">“Set your minds on the things above, not on the things that are on earth.”<strong>Colossians 3:2 · New American Standard Bible (NASB)</strong></div></header><section class="section light center"><div class="narrow"><img class="ministry-logo" src="assets/focus-students-logo.png" alt="Focus Student Ministries logo"><h2>A place to grow in Christ.</h2><p class="lead">Focus Students is part of the Little Creek MBC church family. Students are invited to build friendships, study God's Word, worship, and keep their eyes focused on Jesus.</p></div></section><section class="section"><div class="narrow"><h2>Gather With Us</h2><div class="two"><div class="card"><h3>Sunday Evening</h3><p>Evening Youth Meeting · 6:00 PM</p></div><div class="card"><h3>Wednesday Evening</h3><p>Focus Students · 6:30 PM</p></div></div><p class="muted">Schedules may vary for holidays, school breaks, and special events. Please contact the church to confirm.</p><a class="btn" href="calendar.html">See Upcoming Events</a></div></section><section class="section dark center"><h2>Keep Your Eyes on Jesus.</h2><p class="lead">Come be part of what God is doing at Focus Students.</p><a class="btn" href="index.html#connect">Connect With Little Creek</a></section><footer class="footer"><div><strong>LITTLE CREEK MISSIONARY BAPTIST CHURCH</strong><br><span style="color:var(--gold);font-style:italic">One Church. One Mission. Every Generation.</span></div><div><small>1296 Hwy 46 North · P.O. Box 389<br>Sheridan, AR 72150<br>© <span id="year"></span> Little Creek MBC</small></div></footer><script>document.getElementById('year').textContent=new Date().getFullYear();</script><script>
 if ('serviceWorker' in navigator) {
-  window.addEventListener('load', () => navigator.serviceWorker.register('/service-worker.js').catch(() => {}));
+  window.addEventListener('load', () => navigator.serviceWorker.register('./service-worker.js', {scope: './'}).catch(() => {}));
 }
 </script>
 </body></html>

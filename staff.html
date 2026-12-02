@@ -30,8 +30,8 @@
 .links .about-dropdown .dropdown-menu a:hover{background:#1b3042;color:var(--gold)}
 @media(max-width:760px){.links .about-dropdown{display:block}.links .about-dropdown .dropdown-menu{position:static;box-shadow:none;border-top:1px solid #c6a66b;margin:6px 0 2px 10px;min-width:0}.links .about-dropdown .dropdown-menu a{padding:8px 12px}.links .about-dropdown summary{display:inline-block}}
 </style><meta name="theme-color" content="#101d2b">
-<link rel="manifest" href="/manifest.webmanifest">
-<link rel="apple-touch-icon" href="/assets/app-icon-192.png">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./assets/app-icon-192.png">
 </head><body>
 <div class="top">LITTLE CREEK MISSIONARY BAPTIST CHURCH · SHERIDAN, ARKANSAS</div>
 <nav class="nav"><a class="brand" href="index.html"><img src="assets/little-creek-logo.png" alt="Little Creek MBC logo"><span>LITTLE CREEK<br>MISSIONARY BAPTIST CHURCH</span></a><div class="links"><a href="index.html">Home</a>
@@ -48,7 +48,7 @@
 <style>.staff-card{display:grid;grid-template-columns:minmax(220px,340px) 1fr;gap:34px;align-items:center;background:var(--cream);padding:24px;border-top:4px solid var(--gold);box-shadow:0 12px 32px #172b3a14}.staff-card img{width:100%;height:auto;max-height:none;object-fit:contain;object-position:center;display:block}.staff-card h3{margin:0 0 8px;font-size:32px}.staff-title{font:700 13px Arial;letter-spacing:.09em;text-transform:uppercase;color:#9a783c}.staff-card p{max-width:620px}@media(max-width:650px){.staff-card{grid-template-columns:1fr}.staff-card img{height:auto;max-height:none;object-fit:contain;object-position:center}}</style>
 <script>
 if ('serviceWorker' in navigator) {
-  window.addEventListener('load', () => navigator.serviceWorker.register('/service-worker.js').catch(() => {}));
+  window.addEventListener('load', () => navigator.serviceWorker.register('./service-worker.js', {scope: './'}).catch(() => {}));
 }
 </script>
 </body></html>

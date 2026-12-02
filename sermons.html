@@ -22,8 +22,8 @@
 .links .about-dropdown .dropdown-menu a:hover{background:#1b3042;color:var(--gold)}
 @media(max-width:760px){.links .about-dropdown{display:block}.links .about-dropdown .dropdown-menu{position:static;box-shadow:none;border-top:1px solid #c6a66b;margin:6px 0 2px 10px;min-width:0}.links .about-dropdown .dropdown-menu a{padding:8px 12px}.links .about-dropdown summary{display:inline-block}}
 </style><meta name="theme-color" content="#101d2b">
-<link rel="manifest" href="/manifest.webmanifest">
-<link rel="apple-touch-icon" href="/assets/app-icon-192.png">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./assets/app-icon-192.png">
 </head><body>
 <div class="topbar">1296 HWY 46 NORTH · SHERIDAN, ARKANSAS 72150</div>
 <nav class="nav"><a class="brand" href="index.html"><img src="assets/little-creek-logo.png" alt="Little Creek MBC logo"><span>LITTLE CREEK<br>MISSIONARY BAPTIST CHURCH</span></a><div class="links"><a href="index.html">Home</a>
@@ -40,7 +40,7 @@
 <section class="section dark center"><div class="narrow"><div class="eyebrow">Stay connected</div><h2>Worship with us in person.</h2><p class="lead">Online messages are a helpful resource, but we'd love to welcome you to worship with our church family.</p><a class="btn" href="index.html#services">View Service Times</a><a class="btn" href="calendar.html">Church Calendar</a></div></section>
 <footer class="footer"><div><strong>LITTLE CREEK MISSIONARY BAPTIST CHURCH</strong><br><span class="tagline">One Church. One Mission. Every Generation.</span></div><div><small>1296 Hwy 46 North · Sheridan, AR 72150<br>© <span id="year"></span> Little Creek MBC</small></div></footer><script>document.getElementById('year').textContent=new Date().getFullYear();</script><script>
 if ('serviceWorker' in navigator) {
-  window.addEventListener('load', () => navigator.serviceWorker.register('/service-worker.js').catch(() => {}));
+  window.addEventListener('load', () => navigator.serviceWorker.register('./service-worker.js', {scope: './'}).catch(() => {}));
 }
 </script>
 </body></html>

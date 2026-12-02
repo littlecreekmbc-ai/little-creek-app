@@ -1,13 +1,15 @@
-const CACHE_NAME = 'little-creek-mbc-v1';
+const BASE = new URL('./', self.location.href);
+const CACHE_NAME = 'little-creek-mbc-v2';
 const APP_FILES = [
-  '/', '/index.html', '/about.html', '/staff.html', '/vision.html',
-  '/what-we-believe.html', '/focus-students.html', '/creek-kidz.html',
-  '/calendar.html', '/sermons.html', '/manifest.webmanifest',
-  '/assets/little-creek-logo.png', '/assets/app-icon-192.png', '/assets/app-icon-512.png',
-  '/assets/church-homepage.jpg', '/assets/focus-students-logo.png',
-  '/assets/creek-kidz-logo.png', '/assets/jason-howard.jpg',
-  '/assets/know-grow-go-vision-banners.png'
-];
+  'index.html', 'about.html', 'staff.html', 'vision.html',
+  'what-we-believe.html', 'focus-students.html', 'creek-kidz.html',
+  'calendar.html', 'sermons.html', 'manifest.webmanifest',
+  'assets/little-creek-logo.png', 'assets/app-icon-192.png', 'assets/app-icon-512.png',
+  'assets/church-homepage.jpg', 'assets/focus-students-logo.png',
+  'assets/creek-kidz-logo.png', 'assets/jason-howard.jpg',
+  'assets/know-grow-go-vision-banners.png', 'assets/vision-know.jpg',
+  'assets/vision-grow.jpg', 'assets/vision-go.jpg'
+].map(path => new URL(path, BASE).href);
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_FILES)).then(() => self.skipWaiting()));
 });
@@ -23,5 +25,5 @@ self.addEventListener('fetch', event => {
       caches.open(CACHE_NAME).then(cache => cache.put(request, copy));
     }
     return response;
-  }).catch(() => caches.match(request).then(cached => cached || (request.mode === 'navigate' ? caches.match('/index.html') : undefined))));
+  }).catch(() => caches.match(request).then(cached => cached || (request.mode === 'navigate' ? caches.match(new URL('index.html', BASE).href) : undefined))));
 });
